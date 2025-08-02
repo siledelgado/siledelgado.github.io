@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Salud TLGB+ Concepción</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="author" content="">
+    <meta name="keywords" content="">
+    <meta name="description" content="Red de profesionales de la salud aliados a la comunidad TLGB+ de Concepción, Paraguay.">
+
+    <link rel="stylesheet" type="text/css" href="css/normalize.css">
+    <link rel="stylesheet" type="text/css" href="fonts/icomoon/icomoon.css">
+    <link rel="stylesheet" type="text/css" href="css/vendor.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@400;700&family=Jost:wght@300;400;700&family=Public+Sans:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?display=swap&family=Noto+Sans:wght@400;500;700;900&family=Public+Sans:wght@400;500;700;900" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script src="js/modernizr.js"></script>
+    <style>
+        /* CSS adicional para el estilo LGBT+ */
+        :root {
+            --lgbt-red: #FF0000;
+            --lgbt-orange: #FF8000;
+            --lgbt-yellow: #FFFF00;
+            --lgbt-green: #008000;
+            --lgbt-blue: #0000FF;
+            --lgbt-purple: #8B00FF;
+            --lgbt-pink: #FFC0CB;
+            --lgbt-cyan: #00FFFF;
+        }
+
+        .btn-hvr-effect, .btn-accent {
+            background-image: linear-gradient(to right, var(--lgbt-red), var(--lgbt-orange), var(--lgbt-yellow), var(--lgbt-green), var(--lgbt-blue), var(--lgbt-purple));
+            color: white;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        .btn-hvr-effect:hover, .btn-accent:hover {
+            opacity: 0.8;
+            transform: translateY(-2px);
+        }
+
+        .section-title {
+            color: var(--lgbt-purple);
+        }
+
+        .liner::after {
+            background: linear-gradient(to right, var(--lgbt-red), var(--lgbt-yellow), var(--lgbt-green), var(--lgbt-blue));
+        }
+
+        /* CSS del slider y tabs proporcionado */
+        /*--------------------------------------------------------------
+        /** 9. Slick Slider Css
+        --------------------------------------------------------------*/
+        @charset 'UTF-8';
+        /* Slider */
+        .slick-loading .slick-list {
+            background: #fff url('./ajax-loader.gif') center center no-repeat;
+        }
+
+        /* Arrows */
+        .slick-prev,
+        .slick-next {
+            font-size: 0;
+            line-height: 0;
+            position: absolute;
+            top: 50%;
+            display: block;
+            width: 20px;
+            height: 20px;
+            padding: 0;
+            -webkit-transform: translate(0, -50%);
+            -ms-transform: translate(0, -50%);
+            transform: translate(0, -50%);
+            cursor: pointer;
+            color: transparent;
+            border: none;
+            outline: none;
+            background: transparent;
+        }
+        .slick-prev:hover,
+        .slick-prev:focus,
+        .slick-next:hover,
+        .slick-next:focus {
+            color: transparent;
+            outline: none;
+            background: transparent;
+        }
+        .slick-prev:hover:before,
+        .slick-prev:focus:before,
+        .slick-next:hover:before,
+        .slick-next:focus:before {
+            opacity: 1;
+        }
+        .slick-prev.slick-disabled:before,
+        .slick-next.slick-disabled:before {
+            opacity: .25;
+        }
+
+        .slick-prev:before,
+        .slick-next:before {
+            font-family: 'slick';
+            font-size: 20px;
+            line-height: 1;
+            opacity: .75;
+            color: white;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .slick-prev {
+            left: -25px;
+        }
+        [dir='rtl'] .slick-prev {
+            right: -25px;
+            left: auto;
+        }
+        .slick-prev:before {
+            content: '←';
+        }
+        [dir='rtl'] .slick-prev:before {
+            content: '→';
+        }
+
+        .slick-next {
+            right: -25px;
+        }
+        [dir='rtl'] .slick-next {
+            right: auto;
+            left: -25px;
+        }
+        .slick-next:before {
+            content: '→';
+        }
+        [dir='rtl'] .slick-next:before {
+            content: '←';
+        }
+
+        /* Dots */
+        .slick-dotted.slick-slider {
+            margin-bottom: 30px;
+        }
+
+        .slick-dots {
+            position: absolute;
+            bottom: -25px;
+            display: block;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            text-align: center;
+        }
+        .slick-dots li {
+            position: relative;
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            margin: 0 5px;
+            padding: 0;
+            cursor: pointer;
+        }
+        .slick-dots li button {
+            font-size: 0;
+            line-height: 0;
+            display: block;
+            width: 20px;
+            height: 20px;
+            padding: 5px;
+            cursor: pointer;
+            color: transparent;
+            border: 0;
+            outline: none;
+            background: transparent;
+        }
+        .slick-dots li button:hover,
+        .slick-dots li button:focus {
+            outline: none;
+        }
+        .slick-dots li button:hover:before,
+        .slick-dots li button:focus:before {
+            opacity: 1;
+        }
+        .slick-dots li button:before {
+            font-family: 'slick';
+            font-size: 6px;
+            line-height: 20px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 20px;
+            height: 20px;
+            content: '•';
+            text-align: center;
+            opacity: .25;
+            color: black;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .slick-dots li.slick-active button:before {
+            opacity: .75;
+            color: black;
+        }
+
+        /* Slider */
+        .slick-slider {
+            position: relative;
+            display: block;
+            box-sizing: border-box;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+            -khtml-user-select: none;
+            -ms-touch-action: pan-y;
+            touch-action: pan-y;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .slick-list {
+            position: relative;
+            display: block;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+        }
+        .slick-list:focus {
+            outline: none;
+        }
+        .slick-list.dragging {
+            cursor: pointer;
+            cursor: hand;
+        }
+
+        .slick-slider .slick-track,
+        .slick-slider .slick-list {
+            -webkit-transform: translate3d(0, 0, 0);
+            -moz-transform: translate3d(0, 0, 0);
+            -ms-transform: translate3d(0, 0, 0);
+            -o-transform: translate3d(0, 0, 0);
+            transform: translate3d(0, 0, 0);
+        }
+
+        .slick-track {
+            position: relative;
+            top: 0;
+            left: 0;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .slick-track:before,
+        .slick-track:after {
+            display: table;
+            content: '';
+        }
+        .slick-track:after {
+            clear: both;
+        }
+        .slick-loading .slick-track {
+            visibility: hidden;
+        }
+
+        .slick-slide {
+            display: none;
+            float: left;
+            height: 100%;
+            min-height: 1px;
+        }
+        [dir='rtl'] .slick-slide {
+            float: right;
+        }
+        .slick-slide img {
+            display: block;
+        }
+        .slick-slide.slick-loading img {
+            display: none;
+        }
+        .slick-slide.dragging img {
+            pointer-events: none;
+        }
+        .slick-initialized .slick-slide {
+            display: block;
+        }
+        .slick-loading .slick-slide {
+            visibility: hidden;
+        }
+        .slick-vertical .slick-slide {
+            display: block;
+            height: auto;
+            border: 1px solid transparent;
+        }
+        .slick-arrow.slick-hidden {
+            display: none;
+        }
+
+        /* tab-content*/
+        .tab-content {
+            position: relative;
+        }
+        .tab-content .grid {
+            flex-wrap: wrap;
+            justify-content: flex-start;
+        }
+        [data-tab-content] {
+            opacity: 0;
+            visibility: hidden;
+            height: 0;
+        }
+        .active[data-tab-content] {
+            opacity: 1;
+            visibility: visible;
+            height: auto;
+        }
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .tabs .tab {
+            font-weight: 400;
+            color: #053634;
+            cursor: pointer;
+        }
+        .tabs .tab.active,
+        .tabs .tab:hover {
+            color: #053634;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="header-wrap">
+    <header id="header">
+        <div class="container">
+            <div class="inner-content">
+                <div class="grid">
+                    <div class="logo" data-aos="fade-down" data-aos-duration="100">
+                        <a href="#billboard"><img src="images/logo.png"></a>
+                    </div>
+
+                    <nav id="navbar" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="200">
+                        <div class="main-menu">
+                            <ul class="menu-list">
+                                <li class="menu-item active"><a href="#billboard" data-effect="Inicio">Inicio</a></li>
+                                <li class="menu-item"><a href="#projects" class="nav-link" data-effect="Profesionales">Profesionales</a></li>
+                                <li class="menu-item"><a href="#latest-blog" class="nav-link" data-effect="Recursos">Recursos</a></li>
+                                <li class="menu-item"><a href="#footer" class="nav-link" data-effect="Contacto">Contacto</a></li>
+                            </ul>
+                            <div class="hamburger">
+                                <span class="bar"></span>
+                                <span class="bar"></span>
+                                <span class="bar"></span>
+                            </div>
+                        </div>
+
+                        <a href="#footer" class="btn-hvr-effect">
+                            <span>Hablemos</span>
+                            <i class="icon icon-long-arrow-right"></i>
+                        </a>
+
+                    </nav>
+
+                </div>
+            </div>
+        </div>
+    </header>
+</div>
+
+<section id="billboard">
+    <div class="main-banner pattern-overlay">
+        <div class="banner-content" data-aos="fade-up" data-aos-duration="1000">
+            <h2 class="section-subtitle">Red de profesionales de la salud</h2>
+            <h3 class="banner-title">Aliados a la comunidad TLGB+ de Concepción, Paraguay.</h3>
+            <p>Encuentra doctores y doctoras que ofrecen un espacio seguro y de confianza para todos.</p>
+            <div class="btn-wrap">
+                <a href="#projects" class="btn-accent">Ver Profesionales</a>
+            </div>
+        </div>
+        <figure data-aos="fade-left" data-aos-duration="1000" data-aos-delay="500">
+            <img src="images/banner-lgbt.jpg" alt="banner LGBT+" class="banner-image">
+        </figure>
+    </div>
+</section>
+
+<button id="scrollToTopBtn">Top</button>
+
+<section id="about">
+    <div class="container">
+        <div class="row">
+            <div class="inner-content">
+                <div class="company-detail">
+                    <div class="grid">
+                        <figure data-aos="fade-right" data-aos-duration="1000">
+                            <img src="images/about-diverse.jpg" alt="personas diversas" class="single-image">
+                        </figure>
+                        <div class="detail-entry" data-aos="fade-up" data-aos-duration="1000">
+                            <div class="section-header">
+                                <h2 class="section-subtitle liner">Sobre Nosotros</h2>
+                                <h3 class="section-title">Nuestra misión y su importancia</h3>
+                            </div>
+                            <div class="detail-wrap">
+                                <p>Esta página fue creada para conectar a la comunidad TLGB+ de Concepción con profesionales de la salud que comprenden nuestras necesidades y están comprometidos con un trato respetuoso y sin discriminación. Creemos que el acceso a la salud es un derecho fundamental y encontrar el apoyo adecuado es crucial para nuestro bienestar.</p>
+                                <p><strong>La importancia de esta red es vital para la comunidad de Concepción.</strong> En un entorno donde a menudo enfrentamos prejuicios y falta de comprensión, contar con un espacio seguro para atender nuestra salud física y mental es fundamental. Esta plataforma no solo facilita la búsqueda de profesionales aliados, sino que también fomenta un sentido de comunidad y seguridad, garantizando que cada persona pueda recibir la atención que merece sin miedo a ser juzgada.</p>
+                                <div class="btn-wrap">
+                                    <a href="#" class="btn-accent">Leer Más</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <div class="container">
+        <div class="row">
+            <div class="inner-content">
+                <div class="service-content">
+                    <div class="grid">
+                        <div class="detail-entry" data-aos="fade-right" data-aos-duration="1000">
+                            <div class="section-header">
+                                <h2 class="section-subtitle liner">Servicios</h2>
+                                <h3 class="section-title">Directorio de Profesionales</h3>
+                            </div>
+                            <div class="detail-wrap">
+                                <p>Explora nuestro directorio de profesionales de la salud en Concepción. Cada uno de ellos ha manifestado su compromiso con un trato inclusivo y respetuoso hacia la comunidad TLGB+.</p>
+                            </div>
+                        </div>
+
+                        <div class="service-grid grid" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                            <div class="column odd-column">
+                                <div class="icon-box">
+                                    <img src="images/icon-ginecologia.png" alt="Ginecología">
+                                    <div class="title">Ginecología</div>
+                                </div>
+                                <div class="icon-box">
+                                    <img src="images/icon-psiquiatria.png" alt="Psiquiatría">
+                                    <div class="title">Psiquiatría</div>
+                                </div>
+                            </div>
+                            <div class="column">
+                                <div class="icon-box">
+                                    <img src="images/icon-endocrinologia.png" alt="Endocrinología">
+                                    <div class="title">Endocrinología</div>
+                                </div>
+                                <div class="icon-box">
+                                    <img src="images/icon-urologia.png" alt="Urología">
+                                    <div class="title">Urología</div>
+                                </div>
+                                <div class="icon-box">
+                                    <img src="images/icon-salud-mental.png" alt="Salud Mental">
+                                    <div class="title">Salud Mental</div>
+                                </div>
+                            </div>
+                            <div class="column odd-column">
+                                <div class="icon-box">
+                                    <img src="images/icon-medicina-general.png" alt="Medicina General">
+                                    <div class="title">Medicina General</div>
+                                </div>
+                                <div class="icon-box">
+                                    <img src="images/icon-medicina-familiar.png" alt="Medicina Familiar">
+                                    <div class="title">Medicina Familiar</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <div class="row">
+            <div class="inner-content">
+                <div class="grid">
+                    <div class="section-header" data-aos="fade-right">
+                        <h2 class="section-subtitle liner">Profesionales</h2>
+                        <h3 class="section-title">Directorio de la Red</h3>
+                    </div>
+                    <ul class="tabs" data-aos="fade-up">
+                        <li data-tab-target="#all" class="active tab">Todos</li>
+                        <li data-tab-target="#ginecologia" class="tab">Ginecología</li>
+                        <li data-tab-target="#psiquiatria" class="tab">Psiquiatría</li>
+                        <li data-tab-target="#endocrinologia" class="tab">Endocrinología</li>
+                        <li data-tab-target="#urologia" class="tab">Urología</li>
+                    </ul>
+                </div>
+
+                <div class="tab-content">
+                    <div id="all" data-tab-content class="active" data-aos="fade-up">
+                        <div class="grid project-grid">
+                            <figure class="project-style hvr-grayscale">
+                                <img src="images/profesional-1.jpg" alt="Profesional 1" class="project-item">
+                                <figcaption>
+                                    <h3><a href="#">Dra. Sofia Ramirez</a></h3>
+                                    <div class="category-title">Ginecología y Obstetricia</div>
+                                    <a href="#" class="btn-outline-accent">+595 9xx xxxxx</a>
+                                </figcaption>
+                            </figure>
+                            <figure class="project-style hvr-grayscale">
+                                <img src="images/profesional-2.jpg" alt="Profesional 2" class="project-item">
+                                <figcaption>
+                                    <h3><a href="#">Dr. Carlos Mendoza</a></h3>
+                                    <div class="category-title">Psiquiatría</div>
+                                    <a href="#" class="btn-outline-accent">+595 9xx xxxxx</a>
+                                </figcaption>
+                            </figure>
+                            <figure class="project-style hvr-grayscale">
+                                <img src="images/profesional-3.jpg" alt="Profesional 3" class="project-item">
+                                <figcaption>
+                                    <h3><a href="#">Dra. Isabel Vargas</a></h3>
+                                    <div class="category-title">Endocrinología</div>
+                                    <a href="#" class="btn-outline-accent">+595 9xx xxxxx</a>
+                                </figcaption>
+                            </figure>
+                            <figure class="project-style hvr-grayscale">
+                                <img src="images/profesional-4.jpg" alt="Profesional 4" class="project-item">
+                                <figcaption>
+                                    <h3><a href="#">Dr. Ricardo Castro</a></h3>
+                                    <div class="category-title">Urología</div>
+                                    <a href="#" class="btn-outline-accent">+595 9xx xxxxx</a>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div id="ginecologia" data-tab-content>
+                        <div class="grid project-grid">
+                            <figure class="project-style hvr-grayscale">
+                                <img src="images/profesional-1.jpg" alt="Profesional 1" class="project-item">
+                                <figcaption>
+                                    <h3><a href="#">Dra. Sofia Ramirez</a></h3>
+                                    <div class="category-title">Ginecología y Obstetricia</div>
+                                    <a href="#" class="btn-outline-accent">+595 9xx xxxxx</a>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div id="psiquiatria" data-tab-content>
+                        <div class="grid project-grid">
+                            <figure class="project-style hvr-grayscale">
+                                <img src="images/profesional-2.jpg" alt="Profesional 2" class="project-item">
+                                <figcaption>
+                                    <h3><a href="#">Dr. Carlos Mendoza</a></h3>
+                                    <div class="category-title">Psiquiatría</div>
+                                    <a href="#" class="btn-outline-accent">+595 9xx xxxxx</a>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div id="endocrinologia" data-tab-content>
+                        <div class="grid project-grid">
+                            <figure class="project-style hvr-grayscale">
+                                <img src="images/profesional-3.jpg" alt="Profesional 3" class="project-item">
+                                <figcaption>
+                                    <h3><a href="#">Dra. Isabel Vargas</a></h3>
+                                    <div class="category-title">Endocrinología</div>
+                                    <a href="#" class="btn-outline-accent">+595 9xx xxxxx</a>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div id="urologia" data-tab-content>
+                        <div class="grid project-grid">
+                            <figure class="project-style hvr-grayscale">
+                                <img src="images/profesional-4.jpg" alt="Profesional 4" class="project-item">
+                                <figcaption>
+                                    <h3><a href="#">Dr. Ricardo Castro</a></h3>
+                                    <div class="category-title">Urología</div>
+                                    <a href="#" class="btn-outline-accent">+595 9xx xxxxx</a>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="testimonial">
+    <div class="container">
+        <div class="row">
+            <div class="inner-content">
+                <div class="grid">
+                    <div class="section-header" data-aos="fade-right">
+                        <h2 class="section-subtitle liner">Testimonios</h2>
+                        <h3 class="section-title">Lo que dicen nuestros usuarios</h3>
+                        <p>Lee lo que otros miembros de la comunidad tienen que decir sobre la red y los profesionales.</p>
+                    </div>
+                    <div class="testimonial-content" data-aos="fade-up">
+                        <div class="testimonial-slider">
+                            <div class="testimonial-item">
+                                <div class="author-thumb">
+                                    <img src="images/testimonio-1.jpg" alt="testimonio LGBT+" class="review-image">
+                                </div>
+                                <div class="author-detail">
+                                    <q>La Dra. Ramirez me brindó un trato muy profesional y respetuoso. Fue la primera vez que me sentí realmente cómodo en una consulta ginecológica.</q>
+                                    <div class="author-name">Silena Delgado</div>
+                                    <div class="author-profession">Usuario de la red</div>
+                                </div>
+                            </div>
+                            <div class="testimonial-item">
+                                <div class="author-thumb">
+                                    <img src="images/testimonio-2.jpg" alt="testimonio LGBT+" class="review-image">
+                                </div>
+                                <div class="author-detail">
+                                    <q>El Dr. Mendoza es un psiquiatra excelente. Su comprensión y apoyo han sido fundamentales en mi proceso. Lo recomiendo 100%.</q>
+                                    <div class="author-name">Carlos Vera</div>
+                                    <div class="author-profession">Usuario de la red</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="button-container">
+                            <button class="prev slick-arrow">
+                                <i class="icon icon-arrow-left"></i>
+                            </button>
+                            <button class="next slick-arrow">
+                                <i class="icon icon-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="price-table" style="display: none;">
+    </section>
+
+<section id="latest-blog">
+    <div class="container">
+        <div class="row">
+            <div class="inner-content">
+                <div class="section-header align-center" data-aos="fade-down">
+                    <h2 class="section-subtitle">Recursos</h2>
+                    <h3 class="section-title">Artículos y enlaces de interés</h3>
+                </div>
+                <div class="grid" data-aos="fade-up">
+                    <article class="column">
+                        <figure>
+                            <a href="https://ddhh2020.codehupy.org.py/orientacion-sexual-identidad-y-expresion-de-genero/" class="image-hvr-effect">
+                                <img src="images/recurso-lgbt-1.jpg" alt="recurso LGBT+" class="post-image">
+                            </a>
+                        </figure>
+                        <div class="post-item">
+                            <div class="meta-tag">
+                                <div class="meta-date">Mayo 15, 2025</div>
+                                <a href="https://ddhh2020.codehupy.org.py/orientacion-sexual-identidad-y-expresion-de-genero/" class="categories">Salud mental</a>
+                            </div>
+                            <h3 class="post-title">
+                                <a href="https://ddhh2020.codehupy.org.py/orientacion-sexual-identidad-y-expresion-de-genero/">Guía básica de salud mental para la comunidad TLGB+</a>
+                            </h3>
+                        </div>
+                    </article>
+                    <article class="column">
+                        <figure>
+                            <a href="https://www.abc.com.py/nacionales/2025/04/10/derecho-a-una-identidad-personas-trans-presentan-accion-de-inconstitucionalidad-para-cambiar-sus-nombres/" class="image-hvr-effect">
+                                <img src="images/recurso-lgbt-2.jpg" alt="recurso LGBT+" class="post-image">
+                            </a>
+                        </figure>
+                        <div class="post-item">
+                            <div class="meta-tag">
+                                <div class="meta-date">Abril 22, 2025</div>
+                                <a href="https://www.abc.com.py/nacionales/2025/04/10/derecho-a-una-identidad-personas-trans-presentan-accion-de-inconstitucionalidad-para-cambiar-sus-nombres/" class="categories">Derechos</a>
+                            </div>
+                            <h3 class="post-title">
+                                <a href="https://www.abc.com.py/nacionales/2025/04/10/derecho-a-una-identidad-personas-trans-presentan-accion-de-inconstitucionalidad-para-cambiar-sus-nombres/">Derechos de salud para personas trans en Paraguay</a>
+                            </h3>
+                        </div>
+                    </article>
+                    <article class="column">
+                        <figure>
+                            <a href="https://www.somosgay.org/" class="image-hvr-effect">
+                                <img src="images/recurso-lgbt-3.jpg" alt="recurso LGBT+" class="post-image">
+                            </a>
+                        </figure>
+                        <div class="post-item">
+                            <div class="meta-tag">
+                                <div class="meta-date">Marzo 10, 2025</div>
+                                <a href="https://www.somosgay.org/" class="categories">Información</a>
+                            </div>
+                            <h3 class="post-title">
+                                <a href="https://www.somosgay.org/">Organizaciones de apoyo TLGB+ en Concepción, Paraguay</a>
+                            </h3>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="subscribe" style="display: none;">
+    </section>
+
+<!--<section id="association-with">
+    <div class="container">
+        <div class="row">
+            <div class="inner-content">
+                <div class="grid" data-aos="fade-left">
+                    <img src="images/logo-lgbt-1.png" alt="logo LGBT+" class="association-image">
+                    <img src="images/logo-lgbt-2.png" alt="logo LGBT+" class="association-image">
+                    <img src="images/logo-lgbt-3.png" alt="logo LGBT+" class="association-image">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>-->
+
+<footer id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="inner-content">
+                <div class="footer-menu-list" data-aos="fade-up">
+                    <div class="grid">
+                        <div class="footer-menu">
+                            <h3>Explorar</h3>
+                            <ul class="menu-list">
+                                <li class="menu-item">
+                                    <a href="#billboard">Inicio</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="#projects">Profesionales</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="#latest-blog">Recursos</a>
+                                </li>
+                                <li class="menu-item">
+                                    <a href="#footer">Contacto</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer-menu">
+                            <h3>¿Tienes preguntas?</h3>
+                            <ul class="menu-list">
+                                <li class="menu-item">
+                                    <strong>Ubicación</strong>
+                                    Concepción, Paraguay
+                                </li>
+                                <li class="menu-item">
+                                    <strong>Contáctanos</strong>
+                                    +595 9xx xxxxx
+                                </li>
+                                <li class="menu-item">
+                                    <strong>Envíanos un correo</strong>
+                                    <a href="mailto:redsaludlgbt.concepcion@gmail.com">redsaludlgbt.concepcion@gmail.com</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer-item">
+                            <h2>¿Quieres ser parte de esta red?</h2>
+                            <p>Si eres un profesional de la salud en Concepción, Paraguay y deseas unirte a nuestra red de aliados, por favor contáctanos.</p>
+                            <div class="btn-wrap">
+                                <a href="mailto:redsaludlgbt.concepcion@gmail.com" class="btn-accent">Únete a la red</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div id="footer-bottom">
+    <div class="container">
+        <div class="grid">
+            <div class="copyright">
+                <p>© 2025 Red de Salud TLGB+ Concepción. Todos los derechos reservados.</p>
+            </div>
+            <div class="social-links">
+                <ul>
+                    <li>
+                        <a href="#"><i class="icon icon-facebook"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="icon icon-twitter"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="icon icon-youtube"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="icon icon-behance-square"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/jquery-1.11.0.min.js"></script>
+<script src="js/plugins.js"></script>
+<script src="js/slideNav.min.js"></script>
+<script src="js/slideNav.js"></script>
+<script src="js/script.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+
+</body>
+</html>
